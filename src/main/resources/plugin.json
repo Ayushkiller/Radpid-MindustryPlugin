@@ -1,0 +1,11 @@
+{
+    "name": "Rapid",
+    "minGameVersion": 149,
+    "displayName": "Rapid",
+    "author": "Ayush Kumar(Alpfha)",
+    "license": "MIT",
+    "description": "Rapid Plugin",
+    "version": "1",
+    "main": "tower.RapidPredictivePlugin",
+    "java": true
+}
